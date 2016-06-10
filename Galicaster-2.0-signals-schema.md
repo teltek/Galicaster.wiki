@@ -34,8 +34,8 @@
 |   | galicaster-notify-timer-short |  | timer-short | Short timer |
 |   | galicaster-notify-timer-long |  | timer-long | Long timer |
 |   | after-process-ical |  | ical-processed | An ical file was processed |
-|  net | net-up |  | opencast-connected | The opencast connection is alive |
-|   | net-down |  | opencast-unreachable | Opencast is unreachable |
+|  net | net-up |  | opencast-status (True) | The opencast connection is alive |
+|   | net-down |  | opencast-status (False) | Opencast is unreachable |
 |  about | show-about |  | - |  |
 |  provisional | create-mock-mp |  | action-create-mock-mp | (Unused) |
 |  worker | start-operation |  | operation-started | An operation has started |
